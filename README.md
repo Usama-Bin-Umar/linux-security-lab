@@ -190,4 +190,4 @@ This project supports preparation for entry-level cybersecurity roles including:
 
 Cybersecurity Student | SOC & Cloud Security | Health Informatics
 
-GitHub: [Usama-HealthInformatics](https://github.com/Usama-HealthInformatics)
+GitHub: https://github.com/Usama-Bin-Umar
